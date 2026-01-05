@@ -1,0 +1,17 @@
+sentence-transformers
+chromadb
+pypdf
+tqdm
+torch
+torchvision
+Pillow
+ftfy
+regex
+tqdm
+transformers
+accelerate
+torch
+Pillow
+streamlit
+einops
+timm
